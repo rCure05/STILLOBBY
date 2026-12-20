@@ -5,7 +5,35 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#111111">
   <meta name="description" content="Kenalan dengan Obby Rengokai — suka bikin website, main game, dan bikin konten.">
+  <meta name="keywords" content="Obby Rengokai, website builder, frontend, FiveM, GTA 5, Bloodline MC, Kas Team">
+  <meta name="author" content="Obby Rengokai">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:title" content="Obby Rengokai — Website Builder &amp; Gamer">
+  <meta property="og:description" content="Portofolio, karya website, dan cuplikan gaming Obby Rengokai.">
+  <meta property="og:image" content="obby.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23111111'/%3E%3Ctext x='32' y='41' text-anchor='middle' fill='%23ff9f0a' font-family='Arial' font-size='25' font-weight='700'%3EOR%3C/text%3E%3C/svg%3E">
   <title>Obby Rengokai — Website Builder &amp; Gamer</title>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Obby Rengokai",
+      "alternateName": "rCure05",
+      "jobTitle": "Website Builder",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Jakarta",
+        "addressCountry": "ID"
+      },
+      "sameAs": [
+        "https://www.tiktok.com/@stillobby",
+        "https://www.youtube.com/@rCure05",
+        "https://discord.gg/n7MFD7YMGm"
+      ]
+    }
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -65,14 +93,8 @@
       backdrop-filter: blur(18px);
     }
     .nav { min-height: 72px; display: flex; align-items: center; justify-content: space-between; }
-    .brand { display: inline-flex; align-items: center; gap: 10px; font: 700 16px var(--font-heading); letter-spacing: -.04em; }
-    .brand-mark {
-      display: grid; width: 32px; height: 32px; place-items: center;
-      border: 1px solid rgba(255, 159, 10, .35); border-radius: 10px;
-      background: linear-gradient(140deg, rgba(255, 159, 10, .17), rgba(255, 178, 26, .06));
-      color: var(--blue); font-size: 14px;
-    }
-    .brand-dot { color: var(--blue); }
+    .brand { display: inline-flex; align-items: center; }
+    .brand img { display: block; width: auto; height: 33px; }
     .nav-links { display: flex; align-items: center; gap: 31px; color: #d0cdc7; font-size: 13px; font-weight: 700; }
     .nav-links a { transition: color .2s ease; }
     .nav-links a:hover, .nav-links a:focus-visible { color: var(--blue); }
@@ -184,6 +206,13 @@
     .project-type { color: var(--blue); font-size: 9px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
     .project-year { color: #89847a; font-size: 10px; }
     .project-info h3 { margin: 0 0 7px; font-size: 18px; }
+    .project-status {
+      display: inline-flex; align-items: center; gap: 6px; margin: 0 0 10px;
+      color: #b8f0cf; font-size: 9px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase;
+    }
+    .project-status::before { width: 6px; height: 6px; border-radius: 50%; background: var(--green); content: ""; box-shadow: 0 0 9px rgba(105,210,154,.5); }
+    .project-status.prototype { color: #ffd18a; }
+    .project-status.prototype::before { background: var(--gold); box-shadow: 0 0 9px rgba(255,173,22,.5); }
     .project-info p { min-height: 58px; margin: 0 0 13px; color: var(--muted); font-size: 11px; line-height: 1.75; }
     .tech-list { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 15px; }
     .tech { padding: 5px 9px; border: 1px solid rgba(255,159,10,.23); border-radius: 999px; background: rgba(255,159,10,.07); color: #ffc15c; font-size: 10px; font-weight: 700; }
@@ -191,6 +220,17 @@
     .project-link:hover { color: var(--blue); }
     .project-link span { color: var(--blue); font-size: 14px; }
     .project-filters { display: flex; flex-wrap: wrap; gap: 8px; margin: -4px 0 18px; }
+    .project-toolbar { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: -4px 0 18px; }
+    .project-toolbar .project-filters { margin: 0; }
+    .project-search { position: relative; flex: 0 1 210px; }
+    .project-search input {
+      width: 100%; min-height: 38px; padding: 8px 34px 8px 12px;
+      border: 1px solid var(--line); border-radius: 999px;
+      background: rgba(255,255,255,.04); color: var(--text); font-size: 11px;
+    }
+    .project-search input::placeholder { color: #858179; }
+    .project-search input:focus { outline: 2px solid rgba(255,159,10,.45); border-color: transparent; }
+    .project-search svg { position: absolute; right: 12px; top: 11px; width: 15px; height: 15px; color: var(--muted); pointer-events: none; }
     .filter-button {
       padding: 8px 13px; border: 1px solid var(--line); border-radius: 999px;
       background: rgba(255,255,255,.04); color: #c6c1b8; font-size: 11px; font-weight: 700;
@@ -227,6 +267,20 @@
     .interest-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
     .interest-tags span { padding: 7px 11px; border: 1px solid rgba(255,159,10,.25); border-radius: 999px; background: rgba(255,159,10,.08); color: #ffc15c; font-size: 11px; font-weight: 700; }
     .interest-card.offline .interest-tags span { border-color: rgba(255,178,26,.22); background: rgba(255,178,26,.07); color: #ffd36d; }
+    .gaming-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 14px; }
+    .gaming-card { min-height: 150px; padding: 20px; }
+    .gaming-card h3 { margin: 0 0 14px; font-size: 17px; }
+    .game-list, .schedule-list { display: grid; gap: 10px; margin: 0; padding: 0; list-style: none; }
+    .game-list li, .schedule-list li { display: flex; align-items: center; justify-content: space-between; gap: 10px; color: var(--muted); font-size: 11px; }
+    .game-list strong, .schedule-list strong { color: #f4f0e8; text-align: right; }
+    .game-list span:first-child::before { margin-right: 8px; color: var(--blue); content: "●"; font-size: 7px; }
+    .schedule-time { padding: 5px 8px; border: 1px solid rgba(255,159,10,.22); border-radius: 999px; color: #ffd18a; font-size: 9px; white-space: nowrap; }
+    .moment-strip { display: grid; grid-template-columns: repeat(3, 1fr); gap: 7px; }
+    .moment-strip a { position: relative; min-height: 108px; overflow: hidden; border: 1px solid var(--line); border-radius: 10px; background: linear-gradient(145deg, #30291e, #191919); }
+    .moment-strip a::before { position: absolute; inset: 0; background: radial-gradient(circle at 65% 30%, rgba(255,159,10,.38), transparent 25%), linear-gradient(135deg, transparent 55%, rgba(255,255,255,.09)); content: ""; }
+    .moment-strip a:nth-child(2)::before { background: radial-gradient(circle at 30% 60%, rgba(255,178,26,.35), transparent 24%), linear-gradient(135deg, transparent 55%, rgba(255,255,255,.08)); }
+    .moment-strip a:nth-child(3)::before { background: radial-gradient(circle at 70% 70%, rgba(105,210,154,.22), transparent 24%), linear-gradient(135deg, transparent 55%, rgba(255,255,255,.08)); }
+    .moment-strip span { position: absolute; bottom: 8px; left: 8px; color: #fff; font-size: 9px; font-weight: 800; text-shadow: 0 2px 8px #000; }
     .contact-section { padding-bottom: 38px; }
     .contact-card {
       display: flex; align-items: center; justify-content: space-between; gap: 25px;
@@ -237,10 +291,123 @@
     .contact-card p { margin: 0; color: var(--muted); font-size: 11px; }
     .contact-actions { display: flex; flex-shrink: 0; gap: 9px; }
     .contact-actions .button { min-height: 42px; font-size: 10px; }
+    .contact-card.with-form { align-items: flex-start; }
+    .contact-form { display: grid; width: min(440px, 100%); grid-template-columns: 1fr 1fr; gap: 8px; }
+    .contact-form label { display: grid; gap: 5px; color: #d4d0c8; font-size: 9px; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; }
+    .contact-form label.full { grid-column: 1 / -1; }
+    .contact-form input, .contact-form select, .contact-form textarea {
+      width: 100%; border: 1px solid var(--line); border-radius: 9px;
+      background: rgba(255,255,255,.045); color: var(--text); font-size: 11px;
+    }
+    .contact-form input, .contact-form select { min-height: 38px; padding: 8px 10px; }
+    .contact-form textarea { min-height: 72px; resize: vertical; padding: 9px 10px; }
+    .contact-form input:focus, .contact-form select:focus, .contact-form textarea:focus { outline: 2px solid rgba(255,159,10,.45); border-color: transparent; }
+    .contact-form select option { background: #1b1b1b; }
+    .form-actions { grid-column: 1 / -1; display: flex; align-items: center; justify-content: flex-end; gap: 8px; }
+    .form-status { margin-right: auto; color: var(--muted); font-size: 10px; }
     .footer { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 18px 0 24px; border-top: 1px solid rgba(255,255,255,.12); color: #aaa7a1; font-size: 11px; }
     .footer p { margin: 0; }
     .footer-links { display: flex; gap: 17px; }
     .footer-links a:hover { color: var(--blue); }
+    .scroll-progress {
+      position: fixed; z-index: 50; top: 0; left: 0; width: 100%; height: 2px;
+      transform-origin: left; transform: scaleX(0);
+      background: linear-gradient(90deg, var(--gold), #ffe2a3);
+      pointer-events: none;
+    }
+    .pointer-glow {
+      position: fixed; z-index: 18; width: 260px; height: 260px; border-radius: 50%;
+      transform: translate(-50%, -50%); opacity: 0;
+      background: radial-gradient(circle, rgba(255,159,10,.09), transparent 68%);
+      pointer-events: none; transition: opacity .25s ease;
+    }
+    .reveal {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity .65s ease, transform .65s cubic-bezier(.2,.75,.25,1);
+    }
+    .reveal.is-visible { opacity: 1; transform: translateY(0); }
+    .back-to-top {
+      position: fixed; z-index: 30; right: 22px; bottom: 22px;
+      width: 44px; height: 44px; display: grid; place-items: center;
+      border: 1px solid rgba(255,159,10,.32); border-radius: 50%;
+      background: rgba(27,27,27,.92); color: var(--gold);
+      box-shadow: 0 12px 32px rgba(0,0,0,.32);
+      cursor: pointer; opacity: 0; transform: translateY(12px) scale(.92);
+      pointer-events: none; transition: opacity .25s ease, transform .25s ease, background .25s ease;
+    }
+    .back-to-top.is-visible { opacity: 1; transform: translateY(0) scale(1); pointer-events: auto; }
+    .back-to-top:hover { background: #ff9f0a; color: #17120a; transform: translateY(-3px); }
+    .interactive-card { transform-style: preserve-3d; will-change: transform; }
+    .interactive-card .card-label, .interactive-card h3, .interactive-card p,
+    .interactive-card .project-info, .interactive-card .button { transform: translateZ(12px); }
+    .live-stats {
+      display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px;
+      margin-top: 18px; overflow: hidden; border: 1px solid var(--line); border-radius: 14px;
+      background: var(--line);
+    }
+    .live-stat {
+      min-height: 82px; display: grid; align-content: center; padding: 14px 18px;
+      background: rgba(27,27,27,.96);
+    }
+    .live-stat strong { color: var(--text); font: 800 25px/1 var(--font-heading); letter-spacing: -.04em; }
+    .live-stat span { margin-top: 7px; color: var(--muted); font-size: 9px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; }
+    .live-stat strong em { color: var(--gold); font-style: normal; }
+    .custom-cursor, .cursor-ring {
+      position: fixed; z-index: 100; left: 0; top: 0; border-radius: 50%;
+      transform: translate(-50%, -50%); pointer-events: none; opacity: 0;
+      transition: width .18s ease, height .18s ease, opacity .18s ease, background .18s ease, border-color .18s ease;
+    }
+    .custom-cursor { width: 7px; height: 7px; background: var(--gold); box-shadow: 0 0 14px rgba(255,159,10,.75); }
+    .cursor-ring { width: 34px; height: 34px; border: 1px solid rgba(255,159,10,.52); }
+    body.cursor-active .custom-cursor, body.cursor-active .cursor-ring { opacity: 1; }
+    body.cursor-hover .cursor-ring { width: 48px; height: 48px; border-color: rgba(255,159,10,.85); background: rgba(255,159,10,.07); }
+    body.cursor-press .cursor-ring { width: 24px; height: 24px; }
+    .project-preview { cursor: none; }
+    .project-preview::after {
+      position: absolute; z-index: 5; right: 12px; top: 12px;
+      padding: 6px 9px; border: 1px solid rgba(255,255,255,.18); border-radius: 999px;
+      background: rgba(17,17,17,.82); color: #fff; font-size: 9px; font-weight: 800;
+      content: "LIHAT DETAIL"; opacity: 0; transform: translateY(-4px);
+      transition: opacity .2s ease, transform .2s ease;
+    }
+    .project-preview:hover::after { opacity: 1; transform: translateY(0); }
+    .theme-switcher {
+      position: fixed; z-index: 31; right: 22px; bottom: 76px;
+      display: flex; gap: 5px; padding: 5px;
+      border: 1px solid var(--line); border-radius: 999px;
+      background: rgba(27,27,27,.92); box-shadow: 0 12px 32px rgba(0,0,0,.28);
+      backdrop-filter: blur(12px);
+    }
+    .theme-button {
+      width: 28px; height: 28px; display: grid; place-items: center;
+      border: 1px solid transparent; border-radius: 50%;
+      background: transparent; color: var(--muted); font-size: 11px; cursor: pointer;
+    }
+    .theme-button[aria-pressed="true"] { border-color: var(--gold); color: var(--gold); background: rgba(255,159,10,.09); }
+    body.theme-midnight {
+      --bg: #0b1020; --surface: #151d33; --surface-strong: #1b2642;
+      --text: #edf3ff; --muted: #9ba8c4; --blue: #8ab4ff; --violet: #b89cff; --gold: #79d5ff;
+    }
+    body.theme-gaming {
+      --bg: #10120f; --surface: #1a2117; --surface-strong: #20291d;
+      --text: #f4f7ef; --muted: #aab6a3; --blue: #69d29a; --violet: #93dfaa; --gold: #69d29a;
+    }
+    .click-ripple {
+      position: fixed; z-index: 99; width: 12px; height: 12px; border: 2px solid var(--gold);
+      border-radius: 50%; transform: translate(-50%, -50%) scale(1);
+      pointer-events: none; animation: ripple-out .55s ease-out forwards;
+    }
+    @keyframes ripple-out {
+      to { width: 55px; height: 55px; opacity: 0; transform: translate(-50%, -50%) scale(1); }
+    }
+    .confetti-piece {
+      position: fixed; z-index: 99; width: 7px; height: 7px;
+      pointer-events: none; animation: confetti-fly .8s ease-out forwards;
+    }
+    @keyframes confetti-fly {
+      to { transform: translate(var(--confetti-x), var(--confetti-y)) rotate(280deg); opacity: 0; }
+    }
 
     @media (max-width: 850px) {
       .hero { gap: 25px; }
@@ -254,6 +421,8 @@
       .video-grid { grid-template-columns: minmax(0, 1fr) 1.3fr; }
       .video-info { padding: 22px; }
       .filter-status { width: 100%; margin: 2px 0 0; }
+      .gaming-grid { grid-template-columns: 1fr 1fr; }
+      .gaming-card:last-child { grid-column: 1 / -1; }
     }
     @media (max-width: 620px) {
       .container { width: min(100% - 32px, 460px); }
@@ -283,6 +452,7 @@
       .social-card { padding: 18px; }
       .social-links { gap: 7px; }
       .social-link { padding: 8px 9px; }
+      .brand img { height: 31px; }
       .projects-grid { grid-template-columns: 1fr; }
       .project-card:last-child { grid-column: auto; }
       .project-card:last-child .project-preview, .project-preview { min-height: 180px; }
@@ -293,8 +463,21 @@
       .interests-grid { grid-template-columns: 1fr; }
       .interest-card { min-height: auto; padding: 21px; }
       .contact-card { align-items: flex-start; flex-direction: column; padding: 23px 20px; }
+      .contact-card.with-form { flex-direction: column; }
+      .contact-form { grid-template-columns: 1fr; }
+      .contact-form label.full { grid-column: auto; }
+      .form-actions { grid-column: auto; flex-wrap: wrap; }
+      .gaming-grid { grid-template-columns: 1fr; }
+      .gaming-card:last-child { grid-column: auto; }
+      .project-toolbar { align-items: stretch; flex-direction: column; }
+      .project-search { flex-basis: auto; width: 100%; }
       .contact-actions { flex-wrap: wrap; }
       .footer { align-items: flex-start; flex-direction: column; gap: 11px; }
+      .pointer-glow { display: none; }
+      .back-to-top { right: 14px; bottom: 14px; }
+      .theme-switcher { right: 14px; bottom: 68px; }
+      .live-stats { grid-template-columns: 1fr 1fr; }
+      .custom-cursor, .cursor-ring { display: none; }
     }
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
@@ -302,10 +485,14 @@
   </style>
 </head>
 <body>
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <div class="pointer-glow" aria-hidden="true"></div>
+  <span class="custom-cursor" aria-hidden="true"></span>
+  <span class="cursor-ring" aria-hidden="true"></span>
   <header class="topbar">
     <nav class="nav container" aria-label="Navigasi utama">
       <a class="brand" href="#beranda" aria-label="Obby Rengokai, kembali ke beranda">
-        <span class="brand-mark">OR</span><span>obby rengokai<span class="brand-dot">.</span></span>
+        <img src="judul.png" alt="Obby Rengokai">
       </a>
       <button class="menu-toggle" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="nav-links">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
@@ -371,6 +558,38 @@
           </div>
         </article>
       </div>
+      <div class="live-stats" aria-label="Ringkasan profil">
+        <div class="live-stat"><strong data-count="3">0<em>+</em></strong><span>Project live</span></div>
+        <div class="live-stat"><strong data-count="16">0<em>GB</em></strong><span>Memory setup</span></div>
+        <div class="live-stat"><strong data-count="100">0<em>%</em></strong><span>Semangat belajar</span></div>
+        <div class="live-stat"><strong data-count="57">0<em>s</em></strong><span>Last FiveM clip</span></div>
+      </div>
+      <div class="gaming-grid">
+        <article class="card gaming-card">
+          <div class="card-label"><span class="label-icon">🎮</span> Game yang sering dipilih</div>
+          <ul class="game-list">
+            <li><span>GTA V / FiveM</span><strong>Roleplay</strong></li>
+            <li><span>Casual online</span><strong>Bersama teman</strong></li>
+            <li><span>Sand Box</span><strong>Eksplorasi</strong></li>
+          </ul>
+        </article>
+        <article class="card gaming-card">
+          <div class="card-label"><span class="label-icon">◷</span> Waktu main</div>
+          <ul class="schedule-list">
+            <li><span>Biasanya online</span><span class="schedule-time">Setelah Magrib</span></li>
+            <li><span>Konten baru</span><span class="schedule-time">Ada kontennya</span></li>
+            <li><span>Sesi santai</span><span class="schedule-time">Weekend</span></li>
+          </ul>
+        </article>
+        <article class="card gaming-card">
+          <div class="card-label"><span class="label-icon">▶</span> Momen terbaru</div>
+          <div class="moment-strip">
+            <a href="https://www.tiktok.com/@stillobby/video/7719233999725514004" target="_blank" rel="noreferrer" aria-label="Buka momen FiveM 1"><span>FiveM · 01</span></a>
+            <a href="https://www.tiktok.com/@stillobby" target="_blank" rel="noreferrer" aria-label="Buka profil TikTok"><span>Clip · 02</span></a>
+            <a href="https://www.youtube.com/@rCure05" target="_blank" rel="noreferrer" aria-label="Buka channel YouTube"><span>Stream · 03</span></a>
+          </div>
+        </article>
+      </div>
     </section>
 
     <section class="section container" id="video-fivem">
@@ -402,11 +621,18 @@
         <div><span class="eyebrow">Pernah aku bikin</span><h2>Ngulik web, <span class="accent">satu ide per satu ide.</span></h2></div>
         <p class="section-copy">Beberapa konsep dan eksperimen web. Masih terus belajar, jadi karya-karyanya juga ikut berkembang.</p>
       </div>
-      <div class="project-filters" role="group" aria-label="Filter karya">
-        <button class="filter-button" type="button" data-filter="all" aria-pressed="true">Semua</button>
-        <button class="filter-button" type="button" data-filter="web" aria-pressed="false">Web</button>
-        <button class="filter-button" type="button" data-filter="gaming" aria-pressed="false">Gaming</button>
-        <span class="filter-status" aria-live="polite">Menampilkan 3 karya</span>
+      <div class="project-toolbar">
+        <div class="project-filters" role="group" aria-label="Filter karya">
+          <button class="filter-button" type="button" data-filter="all" aria-pressed="true">Semua</button>
+          <button class="filter-button" type="button" data-filter="web" aria-pressed="false">Web</button>
+          <button class="filter-button" type="button" data-filter="gaming" aria-pressed="false">Gaming</button>
+          <span class="filter-status" aria-live="polite">Menampilkan 3 karya</span>
+        </div>
+        <label class="project-search">
+          <span class="muted" style="position:absolute;width:1px;height:1px;overflow:hidden">Cari karya</span>
+          <input type="search" id="project-search" placeholder="Cari karya atau teknologi" autocomplete="off">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m16 16 4 4"/></svg>
+        </label>
       </div>
       <div class="projects-grid">
         <article class="card project-card" data-category="web">
@@ -415,12 +641,15 @@
           </div>
           <div class="project-info">
             <div class="project-meta"><span class="project-type">Konsep personal</span><span class="project-year">Eksperimen 01</span></div>
+            <span class="project-status prototype">Prototype</span>
             <h3>Kopi Kawan</h3>
             <p>Eksperimen bikin halaman kedai kopi yang hangat dan gampang dijelajahi. Fokusnya: warna nyaman, menu simpel, dan sedikit aroma kopi.</p>
             <div class="tech-list"><span class="tech">Next.js</span><span class="tech">Tailwind</span><span class="tech">Figma</span></div>
             <details class="project-details">
-              <summary class="project-link">Lihat catatan</summary>
-              <p>Konsep fiktif untuk latihan membuat pengalaman menu kedai terasa cepat dipindai, dengan warna hangat dan layout yang tetap nyaman di layar kecil.</p>
+              <summary class="project-link">Lihat case study singkat</summary>
+              <p><strong>Masalah:</strong> Menu kedai sering sulit dipindai dengan cepat.</p>
+              <p><strong>Solusi:</strong> Hierarki visual hangat, kategori ringkas, dan kartu menu yang konsisten.</p>
+              <p><strong>Pembelajaran:</strong> Menjaga ritme visual sambil tetap responsif di layar kecil.</p>
             </details>
           </div>
         </article>
@@ -430,8 +659,15 @@
           </div>
           <div class="project-info">
             <div class="project-meta"><span class="project-type">Website</span><span class="project-year">Live</span></div>
+            <span class="project-status">Live</span>
             <h3>Website Kas Team</h3>
             <p>Website Kas Team. Klik untuk melihat project-nya langsung.</p>
+            <div class="tech-list"><span class="tech">Website</span><span class="tech">Community</span></div>
+            <details class="project-details">
+              <summary class="project-link">Lihat case study singkat</summary>
+              <p><strong>Tujuan:</strong> Memperlihatkan identitas dan informasi Kas Team secara ringkas.</p>
+              <p><strong>Fokus:</strong> Navigasi sederhana, tampilan jelas, dan akses cepat ke project live.</p>
+            </details>
             <a class="project-link" href="https://kasteamonlinesas.vercel.app/" target="_blank" rel="noreferrer">Lihat website <span>↗</span></a>
           </div>
         </article>
@@ -441,8 +677,15 @@
           </div>
           <div class="project-info">
             <div class="project-meta"><span class="project-type">Website komunitas</span><span class="project-year">Live</span></div>
+            <span class="project-status">Live</span>
             <h3>Bloodline MC</h3>
             <p>Website Bloodline MC. Klik untuk melihat project-nya langsung.</p>
+            <div class="tech-list"><span class="tech">Gaming</span><span class="tech">Community</span></div>
+            <details class="project-details">
+              <summary class="project-link">Lihat case study singkat</summary>
+              <p><strong>Tujuan:</strong> Menyediakan titik akses informasi bagi komunitas Bloodline MC.</p>
+              <p><strong>Fokus:</strong> Identitas gaming yang kuat, hierarki konten, dan keterbacaan di perangkat mobile.</p>
+            </details>
             <a class="project-link" href="https://bloodlinemc.vercel.app/" target="_blank" rel="noreferrer">Lihat website <span>↗</span></a>
           </div>
         </article>
@@ -471,30 +714,59 @@
     </section>
 
     <section class="section contact-section container" id="kontak">
-      <div class="contact-card">
-        <div><span class="eyebrow">Udah sampai bawah!</span><h2>Mau bilang <span class="accent">halo?</span></h2><p>Temukan aku di sosial media atau langsung DM di TikTok.</p></div>
-        <div class="contact-actions">
-          <a class="button button-primary" href="https://www.tiktok.com/@stillobby" target="_blank" rel="noreferrer">TikTok <span class="arrow" aria-hidden="true">↗</span></a>
-          <a class="button button-secondary" href="https://discord.gg/n7MFD7YMGm" target="_blank" rel="noreferrer">Discord <span class="arrow" aria-hidden="true">↗</span></a>
+      <div class="contact-card with-form">
+        <div>
+          <span class="eyebrow">Udah sampai bawah!</span>
+          <h2>Mau bilang <span class="accent">halo?</span></h2>
+          <p>Susun pesan singkat di sini, salin, lalu kirim lewat Discord atau TikTok.</p>
         </div>
+        <form class="contact-form" id="contact-form">
+          <label>Nama
+            <input type="text" id="contact-name" name="name" placeholder="Nama kamu" required>
+          </label>
+          <label>Jenis bantuan
+            <select id="contact-service" name="service">
+              <option>Website baru</option>
+              <option>Landing page</option>
+              <option>Perbaikan UI</option>
+              <option>Kolaborasi konten</option>
+              <option>Ngobrol santai</option>
+            </select>
+          </label>
+          <label class="full">Pesan
+            <textarea id="contact-message" name="message" placeholder="Cerita singkat tentang apa yang dibutuhkan..." required></textarea>
+          </label>
+          <div class="form-actions">
+            <span class="form-status" id="form-status" aria-live="polite"></span>
+            <button class="button button-secondary" type="button" id="copy-message">Salin pesan</button>
+            <a class="button button-primary" id="open-discord" href="https://discord.gg/n7MFD7YMGm" target="_blank" rel="noreferrer">Buka Discord <span class="arrow" aria-hidden="true">↗</span></a>
+          </div>
+        </form>
       </div>
     </section>
   </main>
 
   <footer class="footer container">
-    <p>© 2024 Obby Rengokai.</p>
+    <p>© 2026 Obby Rengokai.</p>
     <div class="footer-links">
       <a href="https://www.tiktok.com/@stillobby?is_from_webapp=1&amp;sender_device=pc" target="_blank" rel="noreferrer">TikTok</a>
       <a href="https://www.youtube.com/@rCure05" target="_blank" rel="noreferrer">YouTube</a>
       <a href="#beranda">Back to top ↑</a>
     </div>
   </footer>
+  <div class="theme-switcher" role="group" aria-label="Pilihan tema">
+    <button class="theme-button" type="button" data-theme="amber" aria-label="Tema amber" aria-pressed="true">◉</button>
+    <button class="theme-button" type="button" data-theme="midnight" aria-label="Tema midnight" aria-pressed="false">◐</button>
+    <button class="theme-button" type="button" data-theme="gaming" aria-label="Tema gaming" aria-pressed="false">✦</button>
+  </div>
+  <button class="back-to-top" type="button" aria-label="Kembali ke atas">↑</button>
   <script>
     const menuButton = document.querySelector(".menu-toggle");
     const navLinks = document.querySelector(".nav-links");
     const projectCards = [...document.querySelectorAll(".project-card")];
     const filterButtons = [...document.querySelectorAll(".filter-button")];
     const filterStatus = document.querySelector(".filter-status");
+    const projectSearch = document.querySelector("#project-search");
     const sectionLinks = [...document.querySelectorAll('.nav-links a[href^="#"]')];
 
     menuButton.addEventListener("click", () => {
@@ -512,24 +784,68 @@
       }
     });
 
+    const applyProjectFilters = () => {
+      const activeButton = document.querySelector('.filter-button[aria-pressed="true"]');
+      const selectedFilter = activeButton?.dataset.filter || "all";
+      const searchTerm = projectSearch.value.trim().toLowerCase();
+      let visibleCount = 0;
+
+      projectCards.forEach((card) => {
+        const categoryMatches = selectedFilter === "all" || card.dataset.category === selectedFilter;
+        const searchMatches = !searchTerm || card.textContent.toLowerCase().includes(searchTerm);
+        const isVisible = categoryMatches && searchMatches;
+        card.hidden = !isVisible;
+        if (isVisible) visibleCount += 1;
+      });
+
+      filterStatus.textContent = visibleCount === 1
+        ? "Menampilkan 1 karya"
+        : `Menampilkan ${visibleCount} karya`;
+    };
+
     filterButtons.forEach((button) => {
       button.addEventListener("click", () => {
-        const selectedFilter = button.dataset.filter;
-        let visibleCount = 0;
-
         filterButtons.forEach((filterButton) => {
           filterButton.setAttribute("aria-pressed", String(filterButton === button));
         });
-
-        projectCards.forEach((card) => {
-          const isVisible = selectedFilter === "all" || card.dataset.category === selectedFilter;
-          card.hidden = !isVisible;
-          if (isVisible) visibleCount += 1;
-        });
-
-        filterStatus.textContent = `Menampilkan ${visibleCount} karya`;
+        applyProjectFilters();
       });
     });
+
+    projectSearch.addEventListener("input", applyProjectFilters);
+
+    const contactName = document.querySelector("#contact-name");
+    const contactService = document.querySelector("#contact-service");
+    const contactMessage = document.querySelector("#contact-message");
+    const contactForm = document.querySelector("#contact-form");
+    const formStatus = document.querySelector("#form-status");
+    const copyMessageButton = document.querySelector("#copy-message");
+
+    const buildContactMessage = () => {
+      const name = contactName.value.trim();
+      const service = contactService.value;
+      const message = contactMessage.value.trim();
+      return `Halo Obby! Saya ${name || "[nama belum diisi]"}.\\nJenis bantuan: ${service}\\nPesan: ${message || "[pesan belum diisi]"}`;
+    };
+
+    copyMessageButton.addEventListener("click", async () => {
+      if (!contactName.reportValidity() || !contactMessage.reportValidity()) return;
+      const text = buildContactMessage();
+      try {
+        await navigator.clipboard.writeText(text);
+        formStatus.textContent = "Pesan berhasil disalin.";
+      } catch {
+        const temporaryInput = document.createElement("textarea");
+        temporaryInput.value = text;
+        document.body.appendChild(temporaryInput);
+        temporaryInput.select();
+        document.execCommand("copy");
+        temporaryInput.remove();
+        formStatus.textContent = "Pesan berhasil disalin.";
+      }
+    });
+
+    contactForm.addEventListener("submit", (event) => event.preventDefault());
 
     if ("IntersectionObserver" in window) {
       const sectionObserver = new IntersectionObserver((entries) => {
@@ -547,6 +863,166 @@
 
       document.querySelectorAll("main section[id]").forEach((section) => sectionObserver.observe(section));
     }
+
+    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const finePointer = window.matchMedia("(pointer: fine)").matches;
+    const scrollProgress = document.querySelector(".scroll-progress");
+    const backToTop = document.querySelector(".back-to-top");
+    const pointerGlow = document.querySelector(".pointer-glow");
+
+    if (!reducedMotion && "IntersectionObserver" in window) {
+      const revealObserver = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          entry.target.classList.add("is-visible");
+          revealObserver.unobserve(entry.target);
+        });
+      }, { threshold: 0.12 });
+
+      document.querySelectorAll(".section-heading, .card, .project-card, .interest-card, .contact-card")
+        .forEach((element, index) => {
+          element.classList.add("reveal");
+          element.style.transitionDelay = `${Math.min(index % 3, 2) * 70}ms`;
+          revealObserver.observe(element);
+        });
+    }
+
+    const updateScrollUI = () => {
+      const scrollable = document.documentElement.scrollHeight - window.innerHeight;
+      const progress = scrollable > 0 ? window.scrollY / scrollable : 0;
+      scrollProgress.style.transform = `scaleX(${Math.min(progress, 1)})`;
+      backToTop.classList.toggle("is-visible", window.scrollY > 650);
+    };
+
+    window.addEventListener("scroll", updateScrollUI, { passive: true });
+    updateScrollUI();
+
+    backToTop.addEventListener("click", () => {
+      window.scrollTo({ top: 0, behavior: reducedMotion ? "auto" : "smooth" });
+    });
+
+    if (finePointer && !reducedMotion) {
+      window.addEventListener("pointermove", (event) => {
+        pointerGlow.style.left = `${event.clientX}px`;
+        pointerGlow.style.top = `${event.clientY}px`;
+        pointerGlow.style.opacity = "1";
+      }, { passive: true });
+
+      document.querySelectorAll(".card, .hero-art").forEach((element) => {
+        element.classList.add("interactive-card");
+        element.addEventListener("pointermove", (event) => {
+          const bounds = element.getBoundingClientRect();
+          const x = (event.clientX - bounds.left) / bounds.width - 0.5;
+          const y = (event.clientY - bounds.top) / bounds.height - 0.5;
+          const maxTilt = element.classList.contains("hero-art") ? 4 : 2;
+          element.style.transform = `perspective(900px) rotateX(${y * maxTilt * -1}deg) rotateY(${x * maxTilt}deg) translateY(-2px)`;
+        });
+        element.addEventListener("pointerleave", () => {
+          element.style.transform = "";
+        });
+      });
+    }
+
+    const liveStats = document.querySelector(".live-stats");
+    if (liveStats && "IntersectionObserver" in window) {
+      const countStats = (entries, observer) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          entry.target.querySelectorAll("[data-count]").forEach((stat) => {
+            const target = Number(stat.dataset.count);
+            const suffix = stat.querySelector("em")?.outerHTML || "";
+            const duration = reducedMotion ? 1 : 900;
+            const startedAt = performance.now();
+
+            const tick = (now) => {
+              const progress = Math.min((now - startedAt) / duration, 1);
+              const eased = 1 - Math.pow(1 - progress, 3);
+              stat.innerHTML = `${Math.round(target * eased)}${suffix}`;
+              if (progress < 1) requestAnimationFrame(tick);
+            };
+            requestAnimationFrame(tick);
+          });
+          observer.unobserve(entry.target);
+        });
+      };
+      const statsObserver = new IntersectionObserver(countStats, { threshold: 0.35 });
+      statsObserver.observe(liveStats);
+    }
+
+    if (finePointer && !reducedMotion) {
+      const cursorDot = document.querySelector(".custom-cursor");
+      const cursorRing = document.querySelector(".cursor-ring");
+      let ringX = 0;
+      let ringY = 0;
+
+      window.addEventListener("pointermove", (event) => {
+        cursorDot.style.left = `${event.clientX}px`;
+        cursorDot.style.top = `${event.clientY}px`;
+        ringX = event.clientX;
+        ringY = event.clientY;
+        document.body.classList.add("cursor-active");
+      }, { passive: true });
+
+      const followRing = () => {
+        const currentX = parseFloat(cursorRing.style.left || ringX);
+        const currentY = parseFloat(cursorRing.style.top || ringY);
+        cursorRing.style.left = `${currentX + (ringX - currentX) * 0.18}px`;
+        cursorRing.style.top = `${currentY + (ringY - currentY) * 0.18}px`;
+        requestAnimationFrame(followRing);
+      };
+      requestAnimationFrame(followRing);
+
+      document.querySelectorAll("a, button, summary, input, select, textarea").forEach((element) => {
+        element.addEventListener("pointerenter", () => document.body.classList.add("cursor-hover"));
+        element.addEventListener("pointerleave", () => document.body.classList.remove("cursor-hover"));
+      });
+      window.addEventListener("pointerdown", () => document.body.classList.add("cursor-press"));
+      window.addEventListener("pointerup", () => document.body.classList.remove("cursor-press"));
+      document.documentElement.addEventListener("mouseleave", () => document.body.classList.remove("cursor-active"));
+    }
+
+    const themeButtons = [...document.querySelectorAll(".theme-button")];
+    const savedTheme = localStorage.getItem("portfolio-theme");
+    const applyTheme = (theme) => {
+      document.body.classList.remove("theme-midnight", "theme-gaming");
+      if (theme !== "amber") document.body.classList.add(`theme-${theme}`);
+      themeButtons.forEach((button) => {
+        button.setAttribute("aria-pressed", String(button.dataset.theme === theme));
+      });
+      localStorage.setItem("portfolio-theme", theme);
+    };
+    if (["amber", "midnight", "gaming"].includes(savedTheme)) applyTheme(savedTheme);
+    themeButtons.forEach((button) => {
+      button.addEventListener("click", () => applyTheme(button.dataset.theme));
+    });
+
+    if (!reducedMotion) {
+      window.addEventListener("pointerdown", (event) => {
+        const ripple = document.createElement("span");
+        ripple.className = "click-ripple";
+        ripple.style.left = `${event.clientX}px`;
+        ripple.style.top = `${event.clientY}px`;
+        document.body.appendChild(ripple);
+        ripple.addEventListener("animationend", () => ripple.remove());
+      }, { passive: true });
+    }
+
+    const confettiColors = ["#ff9f0a", "#ffd36d", "#69d29a", "#fff"];
+    copyMessageButton.addEventListener("click", () => {
+      if (reducedMotion) return;
+      for (let index = 0; index < 18; index += 1) {
+        const piece = document.createElement("span");
+        piece.className = "confetti-piece";
+        piece.style.left = `${copyMessageButton.getBoundingClientRect().left + copyMessageButton.offsetWidth / 2}px`;
+        piece.style.top = `${copyMessageButton.getBoundingClientRect().top + copyMessageButton.offsetHeight / 2}px`;
+        piece.style.background = confettiColors[index % confettiColors.length];
+        piece.style.setProperty("--confetti-x", `${(Math.random() - 0.5) * 180}px`);
+        piece.style.setProperty("--confetti-y", `${-40 - Math.random() * 110}px`);
+        piece.style.borderRadius = index % 3 === 0 ? "50%" : "1px";
+        document.body.appendChild(piece);
+        piece.addEventListener("animationend", () => piece.remove());
+      }
+    });
   </script>
 </body>
 </html>
